@@ -18,10 +18,18 @@ _This list is updated automatically by the Metropolia ICT extension._
 
 - 1. Company website: ✔ completed, 4/4 test points (`html-css/index.html`)
 
-### JS modules 1 and 2: Interactive programs and control structures (6 / 30 points)
+### JS modules 1 and 2: Interactive programs and control structures (9 / 30 points)
 
-- 1. Print to the console: ✘ not completed yet, 0/1 test points (`js-1-2/assignment-1/assignment-1.js`)
+- 1. Print to the console: ✔ completed, 1/1 test points (`js-1-2/assignment-1/assignment-1.js`)
+- 2. Greeting: ✔ completed, 2/2 test points (`js-1-2/assignment-2/assignment-2.js`)
 - 3. Sum, product and average: ✔ completed, 3/3 test points (`js-1-2/assignment-3/assignment-3.js`)
 - 4. Sorting hat: ✔ completed, 3/3 test points (`js-1-2/assignment-4/assignment-4.js`)
+
+### JS module 3: Arrays and functions (8 / 30 points)
+
+- 1. Numbers in reverse order: ✔ completed, 2/2 test points (`js-3/assignment-1/assignment-1.js`)
+- 2. Participants in alphabetical order: ✔ completed, 2/2 test points (`js-3/assignment-2/assignment-2.js`)
+- 3. Dogs in reverse alphabetical order: ✔ completed, 2/2 test points (`js-3/assignment-3/assignment-3.js`)
+- 4. Largest first: ✔ completed, 2/2 test points (`js-3/assignment-4/assignment-4.js`)
 
 <!-- metropolia:progress:end -->
